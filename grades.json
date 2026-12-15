@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-15T18:04:43+00:00",
+  "students": {
+    "S101": {
+      "student_id": "S101",
+      "name": "Alice Johnson",
+      "class_section": "Grade 10-A",
+      "email": "alice@school.edu",
+      "updated_at": "2026-12-15T18:03:40+00:00",
+      "scores": [
+        {
+          "subject": "Chemistry",
+          "score": 91.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Computer Science",
+          "score": 96.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "English",
+          "score": 88.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Mathematics",
+          "score": 94.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Physics",
+          "score": 89.0,
+          "max_score": 100.0
+        }
+      ]
+    },
+    "S102": {
+      "student_id": "S102",
+      "name": "Brian Smith",
+      "class_section": "Grade 10-A",
+      "email": "brian@school.edu",
+      "updated_at": "2026-12-15T18:03:40+00:00",
+      "scores": [
+        {
+          "subject": "Chemistry",
+          "score": 81.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Computer Science",
+          "score": 82.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "English",
+          "score": 85.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Mathematics",
+          "score": 78.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Physics",
+          "score": 74.0,
+          "max_score": 100.0
+        }
+      ]
+    },
+    "S103": {
+      "student_id": "S103",
+      "name": "Clara Davis",
+      "class_section": "Grade 10-A",
+      "email": "clara@school.edu",
+      "updated_at": "2026-12-15T18:03:40+00:00",
+      "scores": [
+        {
+          "subject": "Chemistry",
+          "score": 65.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Computer Science",
+          "score": 69.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "English",
+          "score": 72.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Mathematics",
+          "score": 62.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Physics",
+          "score": 58.0,
+          "max_score": 100.0
+        }
+      ]
+    },
+    "S104": {
+      "student_id": "S104",
+      "name": "David Lee",
+      "class_section": "Grade 10-B",
+      "email": "david@school.edu",
+      "updated_at": "2026-12-15T18:03:40+00:00",
+      "scores": [
+        {
+          "subject": "Chemistry",
+          "score": 84.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Computer Science",
+          "score": 90.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "English",
+          "score": 79.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Mathematics",
+          "score": 88.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Physics",
+          "score": 92.0,
+          "max_score": 100.0
+        }
+      ]
+    },
+    "S105": {
+      "student_id": "S105",
+      "name": "Elena Martinez",
+      "class_section": "Grade 10-B",
+      "email": "elena@school.edu",
+      "updated_at": "2026-12-15T18:03:40+00:00",
+      "scores": [
+        {
+          "subject": "Chemistry",
+          "score": 48.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Computer Science",
+          "score": 52.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "English",
+          "score": 61.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Mathematics",
+          "score": 45.0,
+          "max_score": 100.0
+        },
+        {
+          "subject": "Physics",
+          "score": 36.0,
+          "max_score": 100.0
+        }
+      ]
+    },
+    "S106": {
+      "student_id": "S106",
+      "name": "SAI",
+      "class_section": "Grade 10-A",
+      "email": "",
+      "updated_at": "2026-12-15T18:04:43+00:00",
+      "scores": []
+    }
+  }
+}
